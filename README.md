@@ -44,7 +44,7 @@ It provides an interactive way to understand routing decisions and packet flow i
 ## Installation
 
 ```bash
-git clone https://github.com/zodiac9363/NetRouteX
+git clone https://github.com/Selestinasarvini/NetRouteX-
 cd netroutex
 pip install -r requirements.txt
 ```
